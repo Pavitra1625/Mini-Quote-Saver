@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quote Saver</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>📝 Quote Saver</h1>
+        
+        <div class="input-section">
+            <textarea id="quoteInput" placeholder="Enter your favorite quote..."></textarea>
+            <input type="text" id="authorInput" placeholder="Author (optional)">
+            <button onclick="addQuote()">Save Quote</button>
+        </div>
+
+        <div class="quotes-list">
+            <div class="count" id="quoteCount">0 quotes saved</div>
+            <div id="quotesList"></div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
